@@ -1,0 +1,11 @@
+.heading{
+    margin-bottom : 15px;
+    color : white;
+    text-align: center;
+    font-size: 200%;
+}
+
+.to-do-container{
+    max-width: 400px;
+    margin : auto
+}
